@@ -1,0 +1,2 @@
+The FhirPathTester utility does not use any server based facilities, and does not store locally any content that is entered into it's user interface.
+Where content is dragged from the web onto the interface, it is loaded into the application directly, and not stored locally, or on any remote servers.
